@@ -1,9 +1,12 @@
-#Perform Weight Check of a Unit from a Dictionary of Data from Fail Value Condition
+#Perform Result Check of a Unit from a Dictionary of Data from Fail Value Condition
 class DataChecker:
     def __init__(self, data = None):
         self._data = data
 
         self._checkedData = None
+
+    def PerformCheck(self):
+        pass
 
     def getOriginalData(self):
         return self._data
